@@ -1,0 +1,8 @@
+{
+  "scope": "容错建立 HTML 元素父索引和原文范围，支持常见空元素和缺失闭合。最多 128 个元素，不实现浏览器修复算法、脚本和属性解码。",
+  "domain": "1 至 16 个嵌套标签与 0 至 15 的深度预算，失败保留原树。",
+  "mutant": [
+    "        if depth >= limit || t.n == 128 { return false; }",
+    "        if depth > limit || t.n == 128 { return false; }"
+  ]
+}
