@@ -2,6 +2,14 @@
 
 All notable changes to `k-doc-html` follow [SemVer 2.0.0](https://semver.org/) and the K ecosystem versioning policy.
 
+## [0.3.0] - 2026-12-22
+
+### Added
+- Added `is_void_tag`, `find_by_tag`, `child_count`, and `depth_of` to `doc_html`.
+
+### Changed
+- Eliminated per-tag heap allocations and optimized void-tag lookup in `parse_html`.
+
 ## [0.2.2] - 2026-12-21
 
 ### Performance & Verification
