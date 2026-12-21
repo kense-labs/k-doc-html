@@ -4,7 +4,7 @@ import std;
 
 struct Node { name: u8[..63] = "", parent: i64 = -1, start: i64 = 0, end: i64 = 0 }
 struct Tree { nodes: Node[128] = [Node { .. }; 128], n: i64 = 0 }
-fn html_diagnostic(pos: i64) -> u8[>..] { return str("tag at ", pos); }
+inline fn html_diagnostic(pos: i64) -> u8[>..] { return str("tag at ", pos); }
 fn parse_html(s: const u8[:], limit: i64, out: Tree&) -> bool {
     var t = Tree { .. }; var stack: i64[128] = [0; 128]; var depth = 0; var i = 0;
     while i < s.len {
