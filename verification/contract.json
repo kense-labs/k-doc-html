@@ -4,5 +4,12 @@
   "mutant": [
     "        if depth >= limit || t.n == 128 { return false; }",
     "        if depth > limit || t.n == 128 { return false; }"
-  ]
+  ],
+  "verifiedBounds": {
+    "full": 257,
+    "prefix": 256,
+    "previousFull": 256,
+    "previousSource": "20d34232c2d0e6bec8c2c0c0baf553b1efba11d2",
+    "preservedRowsSha256": "ea10eef5273c0ced552488b1401bfa8bc67f7a8ba5fb1a98e94882a1386cef5c"
+  }
 }
