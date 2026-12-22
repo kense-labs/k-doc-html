@@ -1,19 +1,19 @@
 # 有限域契约验证
 
-- 实现提交 `20d34232c2d0e6bec8c2c0c0baf553b1efba11d2`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `9fbd98a69771b4f2f8ddbb558720bbe1cdfa1286`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为容错建立 HTML 元素父索引和原文范围，支持常见空元素和缺失闭合。最多 128 个元素，不实现浏览器修复算法、脚本和属性解码。
-- [独立判据及枚举](model.k) 生成 256 个观察值，期望为真的有 120 个，为假的有 136 个。
+- [独立判据及枚举](model.k) 生成 257 个观察值，期望为真的有 121 个，为假的有 136 个。
 - 输入边界为1 至 16 个嵌套标签与 0 至 15 的深度预算，失败保留原树。
-- 契约文件 SHA-256 为 `03379c0df157d96f355697883ed7a85ccf6666841ba6df46dd06325cc0bd6d5d`。
+- 契约文件 SHA-256 为 `3e7daaf92b080fce0d9d8f3b275ac6379669b6ba6b4e045c51720931002f7765`。
 
 ## 结果
 
 ```text
-states: 511 generated, 256 distinct, 0 left on queue, depth 2
-actions (times enabled): Done=255 Evaluate=255
-VERDICT: PASS
 states: 513 generated, 257 distinct, 0 left on queue, depth 2
 actions (times enabled): Done=256 Evaluate=256
+VERDICT: PASS
+states: 515 generated, 258 distinct, 0 left on queue, depth 2
+actions (times enabled): Done=257 Evaluate=257
 VERDICT: PASS
 ```
 
